@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="310" viewBox="0 0 1120 310" lang="en" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,PingFang SC,Hiragino Sans,Apple SD Gothic Neo,Microsoft YaHei,Meiryo,Malgun Gothic,sans-serif">
+  <title>Before · Sunset, Starry sky — After · Sunset + Sunset, Starry sky + Starry sky</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123d3b"/><stop offset="1" stop-color="#062824"/></linearGradient>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" fill="#68b4a1" opacity=".22"/></pattern>
+    <clipPath id="frame"><rect width="48" height="48" rx="10"/></clipPath>
+    <g id="sea" clip-path="url(#frame)">
+      <rect width="48" height="48" fill="#ffb07a"/><circle cx="28" cy="21" r="10" fill="#fff1bd"/>
+      <path d="M0 21 8 19 19 25 36 25 48 17V48H0Z" fill="#d77359"/><path d="M0 26H48V48H0Z" fill="#1c8e93"/>
+      <path d="M0 32Q11 30 17 33T48 32V48H0Z" fill="#12616c"/><path d="M0 41Q12 38 26 41T48 39V48H0Z" fill="#103948"/>
+      <path d="M20 28h15m-12 3h7m-5 4h7M7 13h8m-4-3h9" stroke="#ffebbb" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g id="sky" clip-path="url(#frame)">
+      <rect width="48" height="48" fill="#303772"/><path d="M34 7a8 8 0 1 0 7 11 8 8 0 0 1-7-11" fill="#fff0be"/>
+      <path d="m10 8 1.2 3.8L15 13l-3.8 1.2L10 18l-1.2-3.8L5 13l3.8-1.2Z" fill="#fff"/>
+      <g fill="#cce7ff"><circle cx="20" cy="7" r="1.2"/><circle cx="24" cy="17" r="1"/><circle cx="5" cy="23" r="1.3"/><circle cx="42" cy="9" r="1"/></g>
+      <path d="M-2 42 16 20l9 11 9-7 17 16v9H-2Z" fill="#939ce6"/><path d="m8 30 8-10 8 10-8-4Z" fill="#e4efff"/>
+      <path d="M-3 31 14 39 33 29 51 34V50H-3Z" fill="#435392"/><path d="M-1 42 11 39 29 42 49 35V51H-1Z" fill="#1a2659"/>
+    </g>
+    <g id="plus" fill="none" stroke="#d5eee6" stroke-width="2.5" stroke-linecap="round"><path d="M-8 0H8M0-8V8"/></g>
+  </defs>
+  <rect width="1120" height="310" rx="23" fill="url(#bg)"/>
+  <rect width="1120" height="310" rx="23" fill="url(#dots)"/>
+  <g fill="#f3fffa" font-weight="650" font-size="25"><text x="39" y="94">Before</text><text x="39" y="235">After</text></g>
+  <path d="M53 127v51m-9-8 9 9 9-9" fill="none" stroke="#7cdbba" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="163" y="34" width="495" height="102" rx="18" fill="#29514e" stroke="#4d726e"/>
+  <g transform="translate(176 47)">
+  <rect width="207" height="76" rx="12" fill="#fff"/>
+  <use xlink:href="#sea" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Sunset</text>
+  <text x="72" y="56" font-size="15" fill="#586a69">Old site</text>
+  <path d="m181 47 8 8m0-8-8 8" stroke="#8b9b9b" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+  <g transform="translate(393 47)">
+  <rect width="207" height="76" rx="12" fill="#fff"/>
+  <use xlink:href="#sky" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Starry sky</text>
+  <text x="72" y="56" font-size="15" fill="#586a69">Old site</text>
+  <path d="m181 47 8 8m0-8-8 8" stroke="#8b9b9b" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+  <use xlink:href="#plus" x="629" y="85"/>
+  <g transform="translate(694 84)" stroke="#80dfb9" stroke-width="3" stroke-linecap="round" fill="none"><circle r="10"/><path d="m7 7 9 9"/></g>
+  <text x="724" y="92" font-size="22" font-weight="500" fill="#c5fbe4">Search the new site by title</text>
+  <rect x="163" y="175" width="929" height="102" rx="18" fill="#29514e" stroke="#4d726e"/>
+  <g transform="translate(176 188)">
+  <rect width="207" height="76" rx="12" fill="#fff"/>
+  <use xlink:href="#sea" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Sunset</text>
+  <text x="72" y="56" font-size="15" fill="#586a69">Old site</text>
+  <path d="m181 47 8 8m0-8-8 8" stroke="#8b9b9b" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+  <g transform="translate(393 188)">
+  <rect width="207" height="76" rx="12" fill="#b1f6d7"/>
+  <use xlink:href="#sea" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Sunset</text>
+  <text x="72" y="56" font-size="15" fill="#00644a">New site</text>
+  <circle cx="185" cy="51" r="10" fill="#02785d"/><path d="m180.5 51 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  <g transform="translate(610 188)">
+  <rect width="207" height="76" rx="12" fill="#fff"/>
+  <use xlink:href="#sky" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Starry sky</text>
+  <text x="72" y="56" font-size="15" fill="#586a69">Old site</text>
+  <path d="m181 47 8 8m0-8-8 8" stroke="#8b9b9b" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+  <g transform="translate(827 188)">
+  <rect width="207" height="76" rx="12" fill="#b1f6d7"/>
+  <use xlink:href="#sky" x="12" y="14"/>
+  <text x="72" y="33" font-weight="650" font-size="19" fill="#0d322c">Starry sky</text>
+  <text x="72" y="56" font-size="15" fill="#00644a">New site</text>
+  <circle cx="185" cy="51" r="10" fill="#02785d"/><path d="m180.5 51 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+  <use xlink:href="#plus" x="1063" y="226"/>
+</svg>

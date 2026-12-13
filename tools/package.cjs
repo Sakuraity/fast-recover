@@ -8,14 +8,22 @@ const files = [
   'core.js', 'source.js', 'search.js', 'cleanup.js', 'backups.js', 'icons/16.png', 'icons/32.png',
   'icons/48.png', 'icons/128.png'
 ];
+// Keep local language links and illustrations working in the extracted ZIP.
+// Only include these reviewed assets. Browser test output stays local.
+const docs = [
+  'README.md', 'README.en.md', 'README.ja.md', 'README.ko.md', 'README.es.md',
+  'docs/images/folder.svg', 'docs/images/batch.png',
+  ...['zh', 'en', 'ja', 'ko', 'es'].map(lang => 'docs/images/tabs-' + lang + '.svg')
+];
 const working = fs.mkdtempSync(path.join(root, '.pack-'));
 try {
   const temp = path.join(working, 'extension.zip');
   execFileSync('zip', ['-Xq', temp, ...files], {cwd: folder});
-  execFileSync('zip', ['-Xq', temp, 'README.md'], {cwd: root});
-  for (const file of files) {
+  execFileSync('zip', ['-Xq', temp, ...docs], {cwd: root});
+  for (const file of [...files, ...docs]) {
     const bytes = execFileSync('unzip', ['-p', temp, file]);
-    if (!bytes.equals(fs.readFileSync(path.join(folder, file)))) throw new Error(file);
+    const base = docs.includes(file) ? root : folder;
+    if (!bytes.equals(fs.readFileSync(path.join(base, file)))) throw new Error(file);
   }
   // One build for both browsers. Preserve the existing Edge download URL.
   for (const browser of ['Chrome', 'Edge']) {

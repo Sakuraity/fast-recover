@@ -27,6 +27,7 @@ debug/
 *.webm
 *.png
 !extension/icons/*.png
+!docs/images/batch.png
 *.zip
 !Fast-Recover-Edge.zip
 !Fast-Recover-Chrome.zip

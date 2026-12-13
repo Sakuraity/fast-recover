@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="1000" height="184" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" lang="en">
+  <title>Fast-Recover-Chrome.zip → Fast-Recover-Chrome / manifest.json</title>
+  <rect width="1000" height="184" rx="18" fill="#f2f6f5"/>
+  <g transform="translate(39 61)">
+    <path d="M4 5Q4 1 9 1H36L51 16V56Q51 61 46 61H9Q4 61 4 56Z" fill="#fff" stroke="#859b99" stroke-width="2"/>
+    <path d="M36 2V16H50M20 1v23" fill="none" stroke="#859b99" stroke-width="2"/>
+    <path d="M16 5h4m1 5h4m-9 5h4m1 5h4" stroke="#617775" stroke-width="3"/>
+    <rect y="29" width="43" height="23" rx="5" fill="#506662"/><text x="7" y="46" fill="#fff" font-size="16" font-weight="700">ZIP</text>
+  </g>
+  <text x="110" y="100" font-size="23" font-weight="500" fill="#324b47">Fast-Recover-Chrome.zip</text>
+  <path d="M406 92h92m-13-13 13 13-13 13" stroke="#49706a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="540" y="24" width="425" height="74" rx="12" fill="#d9f5e9" stroke="#098263" stroke-width="2"/>
+  <path d="M565 46q0-4 4-4h13l6 6h20q4 0 4 4v23h-47Z" fill="#068e72"/>
+  <rect x="565" y="53" width="47" height="26" rx="4" fill="#24b996"/>
+  <text x="630" y="69" font-size="23" font-weight="600" fill="#064b3e">Fast-Recover-Chrome</text>
+  <circle cx="928" cy="61" r="16" fill="#007457"/><path d="m920 61 5 5 11-11" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M588 105v23q0 9 9 9h20" fill="none" stroke="#9bb4ae" stroke-width="2.5" stroke-linecap="round"/>
+  <g transform="translate(631 118)">
+    <path d="M0 2Q0 0 3 0H19L30 11V35Q30 38 27 38H3Q0 38 0 35Z" fill="#fff" stroke="#819794" stroke-width="1.75"/>
+    <path d="M19 1v10h10" fill="none" stroke="#819794" stroke-width="1.5"/>
+    <text x="4" y="28" font-family="Menlo,monospace" font-size="17" font-weight="600" fill="#08765a">{}</text>
+  </g>
+  <text x="680" y="144" font-family="Menlo,Consolas,monospace" font-size="22" fill="#45605b">manifest.json</text>
+</svg>
