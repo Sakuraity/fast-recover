@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const http = require('node:http');
-const withEdge = require('../tools/edge.cjs');
+const withBrowser = require('../tools/browser.cjs');
 const { startFixtures } = require('../tools/fixtures.cjs');
 
 let oldOrigin;
@@ -87,7 +87,7 @@ async function check(context, worker) {
   await popup.locator('#saveAll').click();
   assert.match(await fs.readFile(await (await backup).path(), 'utf8'), /海边风景/);
   assert.equal(await worker.evaluate(async id => (await chrome.tabs.get(id)).discarded, discardedId), true);
-  console.log('PASS  selected and exported an Edge-discarded tab without waking it');
+  console.log('PASS  selected and exported a discarded tab without waking it');
   await popup.locator('#filter').fill('拍摄');
   assert.equal(await popup.locator('.item').count(), 1);
   const download = popup.waitForEvent('download');
@@ -224,10 +224,11 @@ async function main() {
   });
   [oldOrigin, origin] = await startFixtures(server);
   try {
-    await withEdge(withoutOptionalPermissions, {projectRoot: true});
-    await withEdge(withoutOptionalPermissions);
+    await withBrowser(withoutOptionalPermissions, {projectRoot: true});
+    await withBrowser(withoutOptionalPermissions);
+    await withBrowser(withoutOptionalPermissions, {packaged: true});
     requested.length = 0;
-    await withEdge(check, {fixtures: true});
+    await withBrowser(check, {fixtures: true});
   } finally { server.close(); }
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

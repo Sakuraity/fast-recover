@@ -17,7 +17,7 @@ test('Bare hosts, full URLs, and Chinese domains', () => {
   assert.equal(parseSite('中文.' + host).origin, 'https://xn--fiq228c.' + host);
 });
 test('Rejects non-web URLs, credentials and placeholders in the host', () => {
-  for (const input of ['javascript:alert(1)', 'file:///file.txt', 'data:text/plain,x', 'edge://settings',
+  for (const input of ['javascript:alert(1)', 'file:///file.txt', 'data:text/plain,x', 'edge://settings', 'chrome://settings',
     'abc', '', '*.' + host, 'https://%2a.' + host, '/' + host, 'https://a@' + host,
     '{q}.' + host, origin + '\\@' + host]) {
     assert.throws(() => parseSite(input), input);
@@ -62,7 +62,8 @@ test('Manual site names are literal, never patterns, and never empty the query',
 });
 test('Tab picker uses cached titles, skips incognito and never calls a tab method', async () => {
   const tab = { id: 9, title: '  旧论坛标题   -  社区', url: origin + '/9', status: 'complete' };
-  const input = [{ ...tab, discarded: true }, { ...tab, incognito: true }, { ...tab, url: 'edge://newtab' }];
+  const input = [{ ...tab, discarded: true }, { ...tab, incognito: true },
+    { ...tab, url: 'edge://newtab' }, { ...tab, url: 'chrome://newtab/' }];
   const list = listOpen(input);
   assert.equal(list.length, 1);
   assert.equal(list[0].tabId, tab.id);
@@ -98,6 +99,7 @@ test('No history or tab navigation, with a single removal call confined to clean
 test('Project and standalone manifests point to the same extension files', async () => {
   const standalone = JSON.parse(await readFile('extension/manifest.json', 'utf8'));
   const root = JSON.parse(await readFile('manifest.json', 'utf8'));
+  assert.equal(root.version, JSON.parse(await readFile('package.json', 'utf8')).version);
   standalone.action.default_popup = 'extension/' + standalone.action.default_popup;
   standalone.background.service_worker = 'extension/' + standalone.background.service_worker;
   for (const icons of [standalone.icons, standalone.action.default_icon]) {

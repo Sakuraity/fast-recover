@@ -1,8 +1,8 @@
-// This test only closes tabs created here, inside a disposable Edge profile.
+// This test only closes tabs created here, inside a disposable browser profile.
 const assert = require('node:assert/strict');
 const http = require('node:http');
 const fs = require('node:fs/promises');
-const withEdge = require('../tools/edge.cjs');
+const withBrowser = require('../tools/browser.cjs');
 const { startFixtures } = require('../tools/fixtures.cjs');
 
 const titles = ['模拟主帖一', '模拟主帖二', '保留的帖子'];
@@ -30,7 +30,7 @@ async function main() {
   await fs.mkdir('test-results', {recursive: true});
   [source, target] = await startFixtures(server);
   try {
-    await withEdge(async (context, worker) => {
+    await withBrowser(async (context, worker) => {
       context.setDefaultTimeout(7000);
       const old = [context.pages()[0], await context.newPage(), await context.newPage()];
       for (const [i, page] of old.entries()) await page.goto(source + '/' + i);

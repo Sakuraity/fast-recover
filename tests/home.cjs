@@ -1,7 +1,7 @@
 // Local fixtures for pages that used to remain on the homepage.
 const assert = require('node:assert/strict');
 const http = require('node:http');
-const withEdge = require('../tools/edge.cjs');
+const withBrowser = require('../tools/browser.cjs');
 const { startFixtures } = require('../tools/fixtures.cjs');
 
 const term = '动态搜索示例 & 35mm';
@@ -51,7 +51,7 @@ const server = http.createServer((req, res) => {
 async function main() {
   const [source, origin] = await startFixtures(server);
   try {
-    await withEdge(async (context, worker) => {
+    await withBrowser(async (context, worker) => {
       const driver = context.pages()[0];
       await driver.goto(new URL('popup.html', worker.url()).href);
       const cases = [];

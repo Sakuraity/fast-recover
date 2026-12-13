@@ -1,7 +1,7 @@
 import { clean, webURL } from './core.js';
 
 // Read only a live, active document. Never run scripts on a background or
-// discarded tab to recover its heading; Edge already has a title for that tab.
+// discarded tab to recover its heading. Use the browser's cached title instead.
 export async function titleChoices(tab) {
   const url = webURL(tab?.url);
   if (!url || tab.incognito) return [];

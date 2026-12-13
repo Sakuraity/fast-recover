@@ -29,6 +29,7 @@ debug/
 !extension/icons/*.png
 *.zip
 !Fast-Recover-Edge.zip
+!Fast-Recover-Chrome.zip
 .pack-*/
 History
 History-journal
