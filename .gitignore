@@ -1,0 +1,37 @@
+node_modules/
+test-results/
+.DS_Store
+
+# Local browser state, exports and diagnostics
+playwright-report/
+blob-report/
+coverage/
+profiles/
+user-data/
+backups/
+exports/
+logs/
+debug/
+.env
+.env.*
+*.txt
+*.csv
+*.tsv
+*.log
+*.har
+*.jsonl
+*.ndjson
+*.sqlite*
+*.db
+*.trace
+*.webm
+*.png
+!extension/icons/*.png
+*.zip
+!Fast-Recover-Edge.zip
+.pack-*/
+History
+History-journal
+Cookies
+Local Storage/
+Session Storage/

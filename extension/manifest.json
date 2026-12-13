@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "找回页面 · Fast Recover",
+  "version": "1.3.0",
+  "description": "用旧页标题在新域名找回帖子。批量找回后可核对主帖内容，经确认才关闭选中的旧标签页。不会刷新旧页面。",
+  "action": {
+    "default_title": "找回页面",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["activeTab", "storage", "scripting"],
+  "optional_permissions": ["tabs"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "incognito": "not_allowed"
+}
