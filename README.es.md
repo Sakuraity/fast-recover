@@ -25,9 +25,9 @@ Usa **el navegador de escritorio y el perfil donde siguen abiertas las pestañas
 2. Abre la página de extensiones de la tabla y activa el modo de desarrollador. Pulsa **Cargar descomprimida** en Chrome o **Cargar desempaquetada** en Edge.
 3. Selecciona **la carpeta que contiene directamente `manifest.json`**. Si ves el archivo en gris, elige la carpeta actual.
 
-![Ejemplo para Chrome. Descomprime el ZIP y selecciona la carpeta Fast-Recover-Chrome marcada en verde. Dentro debe aparecer manifest.json.](./docs/images/folder.svg)
+![Ejemplo para Chrome. Descomprime el ZIP y selecciona la carpeta Fast-Recover-Chrome marcada en verde. Dentro debe aparecer manifest.json.](./docs/images/folder-es.svg)
 
-La interfaz está en **chino simplificado**. Las instrucciones incluyen los nombres de los botones tal como aparecen en pantalla.
+Las ilustraciones están en español. La interfaz de la extensión está en **chino simplificado**. Los pasos incluyen los nombres de los botones tal como aparecen en pantalla.
 
 > **Guarda primero los títulos.** Desde una pestaña nueva, abre **找回页面** en la barra de herramientas. Pulsa **从标签页选** (Elegir pestañas), permite el acceso, elige el dominio anterior, borra el filtro y pulsa **导出标题 TXT** (Exportar títulos). Comprueba el archivo. Esta operación solo lee los títulos de las pestañas, sin visitar los enlaces antiguos.
 
@@ -37,7 +37,7 @@ La interfaz está en **chino simplificado**. Las instrucciones incluyen los nomb
 2. **Revisa los términos de búsqueda.** Con **去掉站名** (Quitar nombre del sitio), «Exportar favoritos - Foro técnico» se convierte en «Exportar favoritos». Puedes editar cada línea o indicar qué nombre quitar en **指定要去掉的站名**.
 3. **Indica la nueva dirección.** Pega el nuevo dominio o la URL del buscador en **新站地址**. Pulsa **开始逐个搜索** (Buscar una por una) y permite el acceso al nuevo sitio cuando se solicite.
 
-![Ejemplo de la interfaz en chino. A la izquierda se eligen dos de tres pestañas. A la derecha se revisan los títulos y se escribe la nueva dirección junto al globo.](./docs/images/batch.png)
+![A la izquierda se eligen dos de tres pestañas. A la derecha se revisan los títulos y se escribe la nueva dirección junto al globo.](./docs/images/batch-es.png)
 
 Puedes cerrar el panel mientras el navegador siga abierto. Vuelve a abrirlo para ver el progreso o pulsa **完成当前项后停止** para detener la búsqueda al terminar la publicación actual. Si hay varios resultados, no hay coincidencias o necesitas iniciar sesión, revisa la pestaña marcada como **待查看**.
 

@@ -27,7 +27,11 @@ debug/
 *.webm
 *.png
 !extension/icons/*.png
-!docs/images/batch.png
+!docs/images/batch-zh.png
+!docs/images/batch-en.png
+!docs/images/batch-ja.png
+!docs/images/batch-ko.png
+!docs/images/batch-es.png
 *.zip
 !Fast-Recover-Edge.zip
 !Fast-Recover-Chrome.zip

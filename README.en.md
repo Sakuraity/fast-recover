@@ -25,9 +25,9 @@ Use the **desktop browser and profile that still has the old tabs**. Chrome and 
 2. Open the extensions page for your browser, turn on **Developer mode** and click **Load unpacked**.
 3. Select **the folder that directly contains `manifest.json`**. If the file is visible but grayed out, choose the current folder.
 
-![Chrome example. Extract the ZIP and select the green Fast-Recover-Chrome folder containing manifest.json.](./docs/images/folder.svg)
+![Chrome example. Extract the ZIP and select the green Fast-Recover-Chrome folder containing manifest.json.](./docs/images/folder-en.svg)
 
-The extension’s interface is in **Simplified Chinese**. The Chinese labels below match the buttons on screen.
+The illustrations use English. The extension itself uses **Simplified Chinese**. The steps below include the Chinese labels so you can find each button.
 
 > **Save the titles first.** From a new tab, open **找回页面** in the toolbar. Click **从标签页选** (Choose from tabs), allow tab access, select the old domain, clear the filter and click **导出标题 TXT** (Export titles). Check the file. This reads cached tab titles without visiting the old URLs.
 
@@ -37,7 +37,7 @@ The extension’s interface is in **Simplified Chinese**. The Chinese labels bel
 2. **Check the search terms.** With **去掉站名** (Remove site name) enabled, “Export bookmarks - Tech Forum” becomes “Export bookmarks”. Edit any line or use **指定要去掉的站名** to specify the name to remove.
 3. **Enter the new address.** Paste the new domain or search page URL into **新站地址**. Click **开始逐个搜索** (Search one by one) and allow access to the new site when prompted.
 
-![Chinese interface with sample posts. Select two of three tabs on the left. On the right, review the titles without the site name and enter the new address in the globe field.](./docs/images/batch.png)
+![Select two of three tabs on the left. On the right, review the titles without the site name and enter the new address in the globe field.](./docs/images/batch-en.png)
 
 You can close the popup while the browser stays open. Reopen it to see progress or click **完成当前项后停止** to stop after the current post. If several results match, none match or sign-in is required, check the corresponding **待查看** tab yourself.
 

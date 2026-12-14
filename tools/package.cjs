@@ -10,11 +10,19 @@ const files = [
 ];
 // Keep local language links and illustrations working in the extracted ZIP.
 // Only include these reviewed assets. Browser test output stays local.
-const docs = [
-  'README.md', 'README.en.md', 'README.ja.md', 'README.ko.md', 'README.es.md',
-  'docs/images/folder.svg', 'docs/images/batch.png',
-  ...['zh', 'en', 'ja', 'ko', 'es'].map(lang => 'docs/images/tabs-' + lang + '.svg')
-];
+const docs = ['zh', 'en', 'ja', 'ko', 'es'].flatMap(lang => {
+  const guide = lang === 'zh' ? 'README.md' : 'README.' + lang + '.md';
+  const images = [
+    'docs/images/tabs-' + lang + '.svg',
+    'docs/images/folder-' + lang + '.svg',
+    'docs/images/batch-' + lang + '.png'
+  ];
+  const markdown = fs.readFileSync(path.join(root, guide), 'utf8');
+  for (const image of images) {
+    if (!markdown.includes('](./' + image + ')')) throw new Error(guide + ' must reference ' + image);
+  }
+  return [guide, ...images];
+});
 const working = fs.mkdtempSync(path.join(root, '.pack-'));
 try {
   const temp = path.join(working, 'extension.zip');
