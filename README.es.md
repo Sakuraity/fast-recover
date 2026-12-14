@@ -4,11 +4,13 @@
 
 **[↓ ZIP para Chrome](https://github.com/Sakuraity/fast-recover/raw/refs/heads/main/Fast-Recover-Chrome.zip)**　·　**[↓ ZIP para Edge](https://github.com/Sakuraity/fast-recover/raw/refs/heads/main/Fast-Recover-Edge.zip)**
 
-Un foro de fotografía ha cambiado de dominio. Aún tienes abiertas dos publicaciones, *Atardecer* y *Cielo estrellado*. Los enlaces antiguos ya no funcionan, pero los títulos siguen en las pestañas. **No las recargues ni actives las que estén en suspensión.**
+Un foro ha cambiado de dominio. Los enlaces antiguos ya no funcionan, pero aún tienes varias publicaciones abiertas en el navegador. **No recargues esas pestañas ni actives las que estén en suspensión.** Si todavía ves los títulos, puedes usarlos para buscar las publicaciones en el sitio nuevo.
 
-Selecciona las pestañas e indica la nueva dirección del foro. Fast Recover busca cada título en el nuevo sitio. Si solo hay un resultado con ese título, abre la publicación justo a la derecha de la pestaña original para que puedas compararlas.
+Selecciona las pestañas e indica la nueva dirección del foro. Fast Recover busca cada título por separado. Si hay una sola coincidencia, abre la publicación justo a la derecha de la pestaña original y mantiene ambas abiertas.
 
-![Antes hay dos pestañas del sitio anterior. Después, cada una tiene a su derecha una pestaña verde con la misma publicación en el sitio nuevo.](./docs/images/tabs-es.svg)
+![Ejemplo con dos publicaciones del foro, Exportar favoritos y Agrupar pestañas. Cada pestaña original tiene a su derecha otra con el mismo título en el sitio nuevo.](./docs/images/tabs-es.svg)
+
+*En la ilustración, las dos pestañas nuevas están marcadas en verde. En el navegador, fíjate en el dominio de la barra de direcciones para distinguirlas.*
 
 ## Descarga e instalación
 
@@ -32,7 +34,7 @@ La interfaz está en **chino simplificado**. Las instrucciones incluyen los nomb
 ## Recuperar varias publicaciones
 
 1. **Selecciona las pestañas.** Pulsa **批量找回** (Recuperar en lote), elige el dominio anterior, marca las publicaciones y pulsa **下一步** (Siguiente). Puedes cambiar el filtro sin perder la selección. Cambiar de dominio la borra.
-2. **Revisa los términos de búsqueda.** Con **去掉站名** (Quitar nombre del sitio), «Atardecer - Foro de fotografía» se convierte en «Atardecer». Puedes editar cada línea o indicar qué nombre quitar en **指定要去掉的站名**.
+2. **Revisa los términos de búsqueda.** Con **去掉站名** (Quitar nombre del sitio), «Exportar favoritos - Foro técnico» se convierte en «Exportar favoritos». Puedes editar cada línea o indicar qué nombre quitar en **指定要去掉的站名**.
 3. **Indica la nueva dirección.** Pega el nuevo dominio o la URL del buscador en **新站地址**. Pulsa **开始逐个搜索** (Buscar una por una) y permite el acceso al nuevo sitio cuando se solicite.
 
 ![Ejemplo de la interfaz en chino. A la izquierda se eligen dos de tres pestañas. A la derecha se revisan los títulos y se escribe la nueva dirección junto al globo.](./docs/images/batch.png)

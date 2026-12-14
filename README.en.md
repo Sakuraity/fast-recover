@@ -4,11 +4,13 @@
 
 **[↓ Chrome ZIP](https://github.com/Sakuraity/fast-recover/raw/refs/heads/main/Fast-Recover-Chrome.zip)**　·　**[↓ Edge ZIP](https://github.com/Sakuraity/fast-recover/raw/refs/heads/main/Fast-Recover-Edge.zip)**
 
-A photography forum has moved. You still have two posts open, *Sunset* and *Starry sky*. The old links no longer work, but you can still read the tab titles. **Leave those tabs open. Don't refresh them or wake sleeping tabs.**
+A forum changed domains. The old links no longer work, but you still have a dozen posts open in your browser. **Don’t refresh those tabs or wake sleeping ones.** If the tab titles are still visible, you can use them to find the posts on the new site.
 
-Select the tabs and enter the forum’s new address. Fast Recover searches the new site for each post title. When exactly one result matches, it opens the post immediately to the right of its original tab. You can compare them side by side.
+Select the tabs and enter the new address. Fast Recover searches for each title. When exactly one post matches, it opens immediately to the right of the original tab, leaving the original open.
 
-![Two old tabs become two pairs. The green tab to the right of each original is the matching post on the new site.](./docs/images/tabs-en.svg)
+![Browser diagram showing two forum posts, Export bookmarks and Tab groups. After the search, each original tab has a matching new tab on its right.](./docs/images/tabs-en.svg)
+
+*Green marks the two new tabs in this illustration. In your browser, check the domain in the address bar to tell the tabs apart.*
 
 ## Download and install
 
@@ -32,7 +34,7 @@ The extension’s interface is in **Simplified Chinese**. The Chinese labels bel
 ## Recover several posts
 
 1. **Choose tabs.** Click **批量找回** (Batch recovery), choose the old domain, check the posts and click **下一步** (Next). Changing the filter keeps your selection. Switching domains clears it.
-2. **Check the search terms.** **去掉站名** removes the site name, turning “Sunset – Photography Forum” into “Sunset”. Edit any line or use **指定要去掉的站名** to specify the name to remove.
+2. **Check the search terms.** With **去掉站名** (Remove site name) enabled, “Export bookmarks - Tech Forum” becomes “Export bookmarks”. Edit any line or use **指定要去掉的站名** to specify the name to remove.
 3. **Enter the new address.** Paste the new domain or search page URL into **新站地址**. Click **开始逐个搜索** (Search one by one) and allow access to the new site when prompted.
 
 ![Chinese interface with sample posts. Select two of three tabs on the left. On the right, review the titles without the site name and enter the new address in the globe field.](./docs/images/batch.png)
